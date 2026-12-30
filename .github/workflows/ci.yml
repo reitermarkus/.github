@@ -4,7 +4,7 @@ name: CI
 
 jobs:
   ci:
-    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@efdd438e8b981d022c11b1f02cd4a4515561ccc1 # main
+    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@afc60782f9ed65c9213e5ca7bd0ca2b0545b4936 # main
     with:
       image-name: ${{ github.repository_owner }}/github
   renovate:
