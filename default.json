@@ -6,6 +6,7 @@
     "customManagers:dockerfileVersions",
     "customManagers:githubActionsVersions"
   ],
+  "separateMultipleMajor": true,
   "packageRules": [
     {
       "matchDatasources": ["repology"],
